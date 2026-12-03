@@ -19,6 +19,25 @@ I've spent 10 years building the part of a product you never see: orders, paymen
 - 🧪 **Every bug** gets a failing test first, then the fix
 - 🌐 **The full story:** [shelunagori.github.io](https://shelunagori.github.io)
 
+### ⭐ Flagship: Revenue OS
+
+<a href="https://revenue-os-zeta.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/revenue-os-dark.jpg">
+    <img alt="Revenue OS dashboard" src="assets/revenue-os-light.jpg" width="100%">
+  </picture>
+</a>
+
+A **multi-tenant platform** that wins back abandoned carts for online stores. It sends an SMS first, then an **AI voice call**, then a human closer, and it never breaks consent or quiet hours. Every payment moves through a **double-entry ledger** that Postgres itself guards.
+
+- 🧱 **Tenant isolation in the database:** Postgres Row-Level Security, with no bypass role
+- 🚦 **Compliance is a gate:** consent, STOP and quiet hours, re-checked at send time
+- 📈 **Proven lift:** a 10% holdout that is never contacted, always measured
+- ✅ **534/534** API tests on real Postgres · **97.5%** coverage · **25/25** Playwright · **0 drift** under a k6 wallet race
+
+[**Live demo**](https://revenue-os-zeta.vercel.app) · [Architecture tour](https://revenue-os-zeta.vercel.app/architecture) · [Code](https://github.com/Shelunagori/revenue-os)
+<sub>Portfolio POC · synthetic data · built to scale to 1,000+ merchants</sub>
+
 ### 🌙 Built at night
 
 Live, deployed side projects. Each one is built around one hard question.
